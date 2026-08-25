@@ -1,6 +1,7 @@
 🛍️ Customer Shopping Behavior Analysis
 
 
+
 📖 Introduction:
 
 
@@ -8,6 +9,7 @@ Customer Shopping Behavior Analysis is a Data Analytics project that analyzes tr
 
 
 The project uses 3,900 customer purchase records and 18 columns containing demographic, purchase, and shopping-behavior information. The analysis combines Python, PostgreSQL/SQL, and Power BI to transform raw data into meaningful business insights.
+
 
 
 🔍 Project Overview:
@@ -19,19 +21,20 @@ Raw Data → Data Cleaning → Exploratory Data Analysis → Feature Engineering
 
 Key areas analyzed:
 
-Customer demographics and purchasing behavior
+* Customer demographics and purchasing behavior
 
-Revenue by gender and age group
+* Revenue by gender and age group
 
-Product and category performance
+* Product and category performance
 
-Customer subscription behavior
+* Customer subscription behavior
 
-Discount usage
+* Discount usage
 
-Shipping preferences
+* Shipping preferences
 
-Customer segmentation
+* Customer segmentation
+
 
 
 📊 Dataset:
@@ -42,6 +45,8 @@ Total Records: 3,900
 Total Columns: 18
 
 Data Type: Customer transactional/shopping data
+
+
 
 
 🐍 Exploratory Data Analysis using Python:
@@ -73,6 +78,7 @@ Missing review ratings were imputed using the median rating of the respective pr
 
 
 
+
 🗄️ SQL Analysis using PostgreSQL:
 
 
@@ -99,6 +105,8 @@ Business questions answered:
 9. Relationship between repeat purchases and subscriptions
    
 10. Revenue contribution by age group
+
+
     
 
 📈 Power BI Dashboard:
