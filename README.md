@@ -144,11 +144,17 @@ The dashboard helps users quickly understand customer behavior and identify impo
 Tool /                Technology	Purpose
 
 Python       	         Data cleaning, preprocessing & EDA
+
 Pandas	               Data manipulation and analysis
+
 PostgreSQL    	       Database storage and SQL analysis
+
 SQL           	       Business transaction analysis
+
 Power BI	             Interactive dashboard and visualization
+
 Jupyter Notebook	     Python-based analysis
+
 GitHub	               Project documentation and version control
 
 👩‍💻 Author
