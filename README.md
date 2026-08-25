@@ -2,7 +2,7 @@
 
 
 
-📖 Introduction:
+# 📖 Introduction:
 
 
 Customer Shopping Behavior Analysis is a Data Analytics project that analyzes transactional customer data to understand purchasing patterns, customer preferences, spending behavior, product performance, and subscription trends.
@@ -12,7 +12,7 @@ The project uses 3,900 customer purchase records and 18 columns containing demog
 
 
 
-🔍 Project Overview:
+ # Project Overview:
 
 
 The project follows an end-to-end data analytics workflow:
@@ -37,7 +37,7 @@ Key areas analyzed:
 
 
 
-📊 Dataset:
+# 📊 Dataset:
 
 
 Total Records: 3,900
@@ -49,37 +49,37 @@ Data Type: Customer transactional/shopping data
 
 
 
-🐍 Exploratory Data Analysis using Python:
+# 🐍 Exploratory Data Analysis using Python:
 
 
 Python was used for data preparation, cleaning, exploration, and feature engineering.
 
 Main activities:
 
-Loaded data using Pandas
+* Loaded data using Pandas
 
-Performed initial dataset exploration
+* Performed initial dataset exploration
 
-Checked data structure and summary statistics
+* Checked data structure and summary statistics
 
-Identified and handled missing values
+* Identified and handled missing values
 
-Standardized column names
+* Standardized column names
 
-Created Age Groups
+* Created Age Groups
 
-Created Purchase Frequency in Days
+* Created Purchase Frequency in Days
 
-Checked data consistency and redundancy
+* Checked data consistency and redundancy
 
-Prepared the cleaned dataset for database analysis
+* Prepared the cleaned dataset for database analysis
 
 Missing review ratings were imputed using the median rating of the respective product category.
 
 
 
 
-🗄️ SQL Analysis using PostgreSQL:
+# 🗄️ SQL Analysis using PostgreSQL:
 
 
 The cleaned data was loaded into PostgreSQL for structured business analysis.
@@ -109,63 +109,96 @@ Business questions answered:
 
     
 
-📈 Power BI Dashboard:
+# 📈 Power BI Dashboard:
 
 
 An interactive Customer Behavior Dashboard was developed using Power BI to visualize the analyzed data.
 
 Dashboard KPIs:
 
-Number of Customers: 3.9K
+* Number of Customers: 3.9K
 
-Average Purchase Amount: $59.76
+* Average Purchase Amount: $59.76
 
-Average Review Rating: 3.75
+* Average Review Rating: 3.75
+  
 
 Dashboard Visualizations:
 
-Revenue by Category
+* Revenue by Category
 
-Sales by Category
+* Sales by Category
 
-Customer Subscription Status
+* Customer Subscription Status
 
-Revenue by Age Group
+* Revenue by Age Group
 
-Sales by Age Group
+* Sales by Age Group
+
 
 Customer filtering by:
 
-Subscription Status
+* Subscription Status
 
-Gender
+* Gender
 
-Category
+* Category
 
-Shipping Type
+* Shipping Type
 
 The dashboard helps users quickly understand customer behavior and identify important business trends.
 
-🛠️ Tools & Technologies:
+
+
+
+# 🛠️ Tools & Technologies:
 
 
 Tool /                Technology	Purpose
 
-Python       	         Data cleaning, preprocessing & EDA
+Python:        	          Data cleaning, preprocessing & EDA
 
-Pandas	               Data manipulation and analysis
 
-PostgreSQL    	       Database storage and SQL analysis
+Pandas:    	                Data manipulation and analysis
 
-SQL           	       Business transaction analysis
 
-Power BI	             Interactive dashboard and visualization
+PostgreSQL:     	          Database storage and SQL analysis
 
-Jupyter Notebook	     Python-based analysis
 
-GitHub	               Project documentation and version control
+SQL:           	            Business transaction analysis
 
-👩‍💻 Author
+
+Power BI:	                  Interactive dashboard and visualization
+
+
+Jupyter Notebook:     	     Python-based analysis
+
+
+GitHub:     	               Project documentation and version control
+
+
+
+
+# 📌 Business Recommendations:
+
+
+Based on the analysis, the project provides the following recommendations:
+
+* Boost Subscriptions: Promote exclusive benefits and offers for subscribers.
+  
+* Customer Loyalty Programs: Reward repeat buyers to encourage them to become loyal customers.
+  
+* Review Discount Policy: Balance discount-driven sales with profitability and margin control.
+  
+* Product Positioning: Promote highly rated and best-selling products.
+  
+* Targeted Marketing: Focus marketing efforts on high-revenue age groups and customers using express shipping.
+
+
+
+ 
+# 👩‍💻 Author:
 
 Pratiksha Mali
+
 B.Tech – Computer Science & Engineering (Data Science)
